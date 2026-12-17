@@ -1,0 +1,22 @@
+*{
+    margin:0;
+    padding: 0;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    /* background:red; */
+}
+.navbar a{
+    color: white;
+    background-color: rgb(25, 221, 71);
+    text-decoration: none;
+    
+}
+.navbar{
+    background: yellow;
+}
+.navbar li{
+    /* margin:10px; */
+}

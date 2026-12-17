@@ -1,0 +1,1197 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: "Bayon", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size:30px;
+    scroll-behavior: smooth;
+   
+}
+
+.body{
+    padding-top:120px;
+}
+a {
+  color: rgb(101, 16, 16);
+}
+.navbar {
+    /* background: blue; */
+    /* flex: 1; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    
+    /* position: relative; */
+}
+.navbar ul li{
+    position: relative;
+}
+.dropdown li{
+    position: relative;
+}
+.navbar a{
+    color: #FDE047;
+    text-decoration: none;
+    /* background-color:rgb(255, 145, 0); */
+    padding:10px 15px;
+    display: block;
+    transition:all 0.4s;
+}
+.navbar a:hover{
+    color: rgb(253, 253, 253);
+    background: rgb(255, 217, 0);
+    border-radius: 8px;
+    transition: 0.4s ease-in-out;
+    
+    
+}
+.tob-bar{
+    width:100%;
+    height:auto;
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Keeps navbar above cards and carousel */
+    background: #833126;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    
+}
+.logo{
+    width: 150px;
+    padding:10px 20px;
+    height: auto; 
+    display: flex;
+    align-items: center;
+}
+.tob-bar img{
+    width:100px;
+    height:100px;
+}
+.translate{
+    width: auto;
+    height: auto;
+    display: flex;
+    gap:2px;
+    align-items: center;  
+    /* background: rgb(211, 140, 140); */
+    
+}
+
+.navbar li:hover span{
+    display: block;
+}
+.translate img{
+    width:70px;
+    height:auto;
+    padding: 5px 10px;
+    
+    
+}
+.translate a{
+    text-decoration: none;
+}
+.navbar a:hover{
+    transform: scale(1.1);
+}
+.translate img:hover{
+    filter: brightness(60%);
+    transform: scale(1.1);
+    transition:0.3s;
+}
+ .card-form{
+    /* padding: 0 20%; */
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 5px; */
+    width:100%;
+    height:auto;
+    background:  #eae7e7;
+    border-radius: 15px;
+
+ }
+ .card{
+
+    display: flex; 
+    /* padding:5px; */
+    width:300px;
+    height: 1000px;
+    border-radius: 10px !important;
+    margin: 20px;
+    border: none !important;
+    transition: 0.3s;
+    box-shadow: 5px 5px 8px 2px gray;
+ }
+ .card:hover{
+    box-shadow:0 0 10px 5px rgb(230, 88, 88);
+ }
+ .card img{
+    width: 100%;
+    height:auto;
+    border-radius: 10px 10px 0px  0px !important;
+ }
+ .card:hover{
+    transform: scale(1.1);
+    transition: 0.4s ease-in-out;
+ }
+ .cat{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+ }
+ .border{
+    font-family: none;
+    border-radius: 100px;
+    padding: 5px 20px;
+    color: rgb(162, 159, 159);
+    
+ }
+ .border:focus{
+    outline: none;
+ }
+ input[type="text"]{
+    width:300px;
+    height: 50px;
+ }
+ .separate{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    height: auto;
+    /* flex-wrap: wrap; */
+    /* justify-content: center;
+    align-items: center; */
+    /* background: rgb(233, 233, 110); */
+ }
+ .right{
+    color: white;
+    padding: 20px;
+    width:20%;
+    /* margin-top: 40px; */
+    height: 500px;
+    /* margin: auto; */
+    background:  #833126;
+    border-radius:15px;
+    position: sticky;
+    top:140px;      /* Starts below your top navbar (120px header + 20px spacing) */
+    z-index: 100;
+    /* transition:0.3s; */
+    align-self: flex-start;
+    
+    
+   
+ }
+ .left:hover:hover{
+    box-shadow: 0 0 15px 5px #FDE047;
+    /* transform: scale(1.1);
+    transition: 0.3s; */
+ }
+ .right:hover{
+    box-shadow: 0 0 15px 5px #FDE047;
+    /* transform: scale(1.1);
+    transition: 0.3s; */
+ }
+ .left{
+    color: white;
+    padding: 20px;
+    width: 20%;
+    height: 500px;
+    /* margin: auto; */
+    background: #833126;
+    border-radius:15px;
+    position: sticky;
+    top:140px;
+    z-index:100;
+    align-self: flex-start;
+    /* transition: 0.3s; */
+ }
+ .footer{
+    color: rgb(208, 203, 203);
+    background:#833126 ;
+    display: flex;
+    gap:80px;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px;
+ }
+ .card h2{
+    padding:10px;
+    /* font-family: none; */
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom:17px;
+    
+ }
+
+ .slide{
+    padding: 10px;
+    margin-top:60px;
+    border-radius: 8px !important;
+ }
+ 
+.card label{
+    display: block;
+    font-size: 16px;
+    font-weight: normal;
+    color: rgb(90, 90, 90);
+    padding: 0 10px 10px 10px;
+    margin-top:-15px;
+    /* margin-bottom:20px; */
+}
+.card-form .title{
+    flex-basis: 100%;
+    display: flex;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: left;
+    padding: 10px 10px 20px 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.footer2 h4, .footer1 h4{
+    /* font-family: "Noto Sans Khmer", "Kantumruy Pro", sans-serif;  */
+    font-size: 15px;
+    line-height: 1.3;
+    letter-spacing: 0.3px;
+    color: rgb(192, 189, 189); 
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+     text-align: justify;      /* ADD THIS LINE */
+    text-align-last: left;    /* ADD THIS LINE */
+}
+.footer h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30PX;
+}
+.footer .icon{
+    display: inline-flex;
+    /* align-items: center; */
+    gap: 8px;
+    color:  rgb(192, 189, 189); /* light, matches your footer text now */
+    text-decoration: none;
+    font-size: 16px;
+}
+.footer .icon:hover{
+    color: #FDE047; /* your accent yellow, nice touch on hover */
+}
+.footer .icon i{
+    font-size: 20px;
+}
+
+.footer2, .footer1{
+    flex: 1 1 0;       /* all columns share space equally */
+    min-width: 200px;  /* guarantees enough room for headings */
+}
+.footer h3{
+    white-space: nowrap; /* force heading onto one line */
+}
+.footer2 .icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.last{
+    width: 100%;
+    height: 60px;
+    background: #833126;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.last hr{
+    width: 100%;
+    height: 4px;              /* increase this number for thicker */
+    background-color: rgb(248, 234, 234);
+    border: none;
+    margin: 0;                 /* hr has default browser margin — reset it */
+}
+.last p{
+    font-size: 14px;
+    color: rgb(208, 203, 203);
+}
+.right h3{
+    font-size:40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom:40px;
+   
+}
+.right p{
+    font-size:20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right a{
+    color: white;
+    font-size:20px;
+    text-decoration: none;
+    margin-bottom: 5px;
+    
+}
+.right a:hover{
+    color:#FDE047 ;
+}
+
+.left h3{
+    font-size:40px;
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    margin-bottom:40px;
+   
+}
+.left p{
+    font-size:20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left a{
+    color: white;
+    font-size:20px;
+    text-decoration: none;
+    margin-bottom: 5px;
+    
+}
+.left a:hover{
+    color:#FDE047 ;
+}
+.right, .left{
+    box-sizing: border-box; /* padding no longer adds to the 20% width */
+}
+.right h3, .left h3{
+    white-space: nowrap;
+}
+.right p, .left p, .right a, .left a{
+    white-space: nowrap;
+}
+.right, .left{
+    min-width: 150px;
+}
+.left img{
+    width:100px;
+}
+.button1{
+    padding:20px;
+    display: flex;
+    gap: 1px;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: -20px;
+    margin-top:80px;
+}
+.button2{
+    color: rgb(13, 12, 12);
+    width:100px;
+    height:25px;
+    border-radius: 8px;
+    font-size: 15px;
+    border: none;
+    background:#fbbe09 ;
+    transition: 0.3s;
+}
+.button2:hover{
+    color: black;
+    background: #c68e00;
+    transform: scale(1.1);
+    transition: ;
+}
+
+
+.button3 {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.button3 i {
+  font-size: 25px;
+  color: #333;
+  transition: color 0.2s ease-in-out;
+}
+
+/* Change icon color to yellow on hover */
+.button3:hover i {
+  color: #fbbe09;
+}
+.button1{
+    margin-top:-15px;
+}
+.cat{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:110px;
+    width: 100%;
+    height:200px;
+    /* background:yellowgreen; */
+    font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.cat1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-top:10px; */
+    width: 100%;
+    height:200px;
+    /* background:yellowgreen; */
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.cat img{
+    width: fit-content;
+    height:200px;
+}
+.card h3{
+    padding: 10px;
+    font-size: 30px;
+    color:rgb(12, 194, 12);
+    margin-top:-10px;
+    margin-bottom: -20px;
+}
+.contact{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.body-con{
+    display: flex;
+    gap:300px;
+    justify-content:center;
+    align-items: center;
+    margin-bottom: 40px;
+    
+}
+.mine{
+    display: flex;
+    gap:0px;
+    justify-content: center;
+    align-items: center;
+
+}
+.logo1 img{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width:300px;
+    margin-right: 100px;
+}
+.photome img{
+    width:190px;
+    /* height:200px; */
+    border-radius: 0px;
+}
+.text{
+    padding:0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-info{
+    width: 300px;
+    height:254px;
+    flex: 1 1 300px;
+    background: #833126;
+    color: white;
+    border-radius: 0px;
+    padding:20px;
+}
+.contact-info h3{
+    font-size: 32px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-info .icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgb(230,225,225);
+    text-decoration: none;
+    font-size: 18px;
+    margin-bottom: 4px;
+    transition: 0.3s;
+}
+.contact-info .icon:hover{
+    color: #FDE047;
+}
+.contact-info .icon i{
+    font-size: 22px;
+}
+.me{
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.card22{
+    display: flex;
+ justify-content: center;
+ align-items: center;
+ margin-top: 20px;
+ margin-bottom: 20px;
+}
+.cardme{
+   
+    padding: 20px;
+ width: 500px;
+ height: auto;
+ background: #eaeaea;
+ border-radius: 10px;
+ 
+}
+.cardme h4{
+    font-family: "Bayon", sans-serif;
+    font-size: 18px;
+}
+
+.h{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+.h h3{
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #833126;
+}
+.contact-form-box{
+    margin-bottom: 20px;
+    width: 50%;
+    margin-left:400px;
+    flex: 2 1 400px;
+    background: #eae7e7;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.contact-form-box label{
+    display: block;
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: rgb(60,60,60);
+}
+.contact-form-box input,
+.contact-form-box textarea{
+    width: 100%;
+    font-family: "Bayon", sans-serif;
+    font-size: 18px;
+    padding: 10px 14px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+.contact-form-box input:focus,
+.contact-form-box textarea:focus{
+    outline: none;
+    border-color: #833126;
+}
+.contact-form-box textarea{
+    resize: vertical;
+    min-height: 140px;
+}
+.contact-submit{
+    width: 200px;
+    height: 45px;
+    border-radius: 8px;
+    border: none;
+    background: #fbbe09;
+    color: rgb(13,12,12);
+    font-size: 18px;
+    transition: 0.3s;
+}
+.contact-submit:hover{
+    background: #c68e00;
+    transform: scale(1.05);
+}
+.form-success{
+    display: none;
+    margin-top: 15px;
+    font-size: 16px;
+    color: #2e7d32;
+}
+
+iframe {
+    width: 100%;
+    max-width: 500px;
+    height: 200px;
+    display: block;
+    margin: 20px auto;
+    border: 0;
+    border-radius: 10px;
+}
+
+/* ---------- TABLET ---------- */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    /* ---------- TOP BAR ---------- */
+    .tob-bar {
+        width: 100%;
+        height: auto;
+        padding: 10px 15px;
+        display: flex;
+        top: 0;
+        flex-wrap: wrap;          /* allow nav to drop to its own row */
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+    }
+    .navbar{
+        /* background-color: #2e7d32; */
+        width: 40%;
+    }
+    .logo{
+        width: 10% !important;
+    }
+    form{
+        width: 20% !important;
+        /* background-color: #2e7d32; */
+    }
+    .translate{
+        width: 10%;
+    }
+    
+    .contact{
+        margin: 0;
+    }
+    .body-con{
+        margin: 0;
+        gap: 0;
+    }
+    .logo {
+
+        flex-shrink: 0;
+        width: auto;
+        padding: 5px;
+    }
+    .logo1 img{
+        margin: 0;
+        width: 100%;
+        
+    }
+    .logo1 img{
+        margin: 0;
+        width: 100%;
+        height: auto;
+        
+    }
+
+    .logo img {
+        width: 70px;
+        height: 70px;
+        /* margin-left: 400px; */
+    }
+    
+
+    /* nav takes remaining space and can wrap to 2 lines if needed,
+       so search + flags never get pushed off */
+    .navbar {
+        flex: 1 1 auto;
+        min-width: 0;
+        
+    }
+
+    .navbar ul {
+        display:flex;
+        flex-wrap:wrap;
+        row-gap: 4px;
+        column-gap: 2px;
+        justify-content: center;
+    }
+    .navbar a {
+        font-size: 12px;
+        padding: 4px 6px; 
+        white-space: nowrap;
+
+    }
+
+    .tob-bar form {
+        flex-shrink: 0;
+        width: 110px;
+    }
+
+    input[type="text"] {
+        width: 100%;
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .translate {
+        flex-shrink: 0;
+        gap: 2px;
+    }
+
+    .translate img {
+        width: 26px;
+        height: auto;
+        padding: 2px;
+    }
+
+
+    /* ---------- MAIN LAYOUT ---------- */
+    .separate {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .right,
+    .left {
+        width: 20%;
+        min-width: 130px;
+        height: auto;
+        padding: 15px;
+    }
+
+    .right h3,
+    .left h3 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .right p,
+    .left p,
+    .right a,
+    .left a {
+        font-size: 15px;
+    }
+
+    .left img {
+        width: 70px;
+    }
+
+    .CORLOR {
+        width: 56%;
+    }
+
+    .cat{
+        margin: 0;
+    }
+
+
+    /* ---------- CARDS: 2 per row (margin fix included) ---------- */
+    .card-form {
+        gap: 15px;
+    }
+
+    .card {
+        width: calc(50% - 7.5px);   /* half the gap, split between 2 cards */
+        height: auto;                /* remove the fixed 1000px height */
+        margin: 0;                   /* override the default 20px margin — this was the bug */
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        max-height: 200px;
+        object-fit: cover;
+    }
+
+    .card h2 {
+        font-size: 17px;
+        padding: 8px;
+        margin-bottom: 6px;
+    }
+    .card:hover{
+        z-index:10;
+    }
+
+    .card label {
+        font-size: 13px;
+    }
+
+    .card h3 {
+        font-size: 20px;
+        padding: 6px 8px;
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .button1 {
+        padding: 10px;
+        margin-top: 8px;
+        margin-bottom: 10px;
+    }
+
+    .button2 {
+        width: 85px;
+        height: 26px;
+        font-size: 12px;
+    }
+
+    .card-form .title {
+        font-size: 22px;
+        padding: 8px;
+        margin-top: 12px;
+    }
+
+
+    /* ---------- FOOTER ---------- */
+    .footer {
+        gap: 25px;
+        padding: 25px 20px;
+        flex-wrap: wrap;
+    }
+
+    .footer1,
+    .footer2 {
+        min-width: 180px;
+        flex: 1 1 40%;
+    }
+
+    .footer h3 {
+        font-size: 20px;
+    }
+
+    .footer1 h4,
+    .footer2 h4 {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .footer .icon {
+        font-size: 13px;
+    }
+
+    .footer .icon i {
+        font-size: 16px;
+    }
+    .body-con{
+        margin-top: 20px;
+        gap: 10px;
+    }
+    .me{
+        margin-top: 20px;
+    }
+    .contact-form-box{
+        margin-left: 200px;
+    }
+}
+
+
+/* ================================================================
+   PHONE / MOBILE  (up to 768px)
+   ================================================================ */
+@media (max-width: 768px) {
+
+    * {
+        font-size: 16px; /* override the huge 30px global default */
+    }
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* ---------- TOP BAR ---------- */
+    .tob-bar {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 8px 10px;
+        gap: 8px;
+    }
+
+    .logo {
+        width: auto;
+        padding: 0;
+        justify-content: center;
+        align-self: center;
+    }
+
+    .logo img {
+        width: 60px;
+        height: 60px;
+        margin: 0;           /* kill the desktop margin-right/left hacks */
+    }
+
+    .navbar {
+        width: 100%;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        row-gap: 4px;
+        column-gap: 2px;
+        width: 100%;
+    }
+
+    .navbar a {
+        font-size: 11px;
+        padding: 5px 6px;
+    }
+
+    .tob-bar form {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    input[type="text"] {
+        width: 90%;
+        height: 34px;
+        font-size: 13px;
+    }
+
+    .translate {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .translate img {
+        width: 40px;
+        padding: 3px;
+    }
+
+    .slide {
+        margin-top: 10px;
+        padding: 6px;
+    }
+
+    /* ---------- CATEGORY HEADER ---------- */
+    .cat,
+    .cat1 {
+        margin-top: 10px;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        text-align: center;
+    }
+
+    /* ---------- MAIN LAYOUT: stack sidebar under content ---------- */
+    .separate {
+        flex-direction: column;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .right,
+    .left {
+        width: 100%;
+        height: auto;
+        position: static;      /* sticky sidebars don't make sense stacked */
+        padding: 15px;
+    }
+
+    .right h3,
+    .left h3 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .right p,
+    .left p,
+    .right a,
+    .left a {
+        font-size: 14px;
+        white-space: normal;
+    }
+
+    .left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .left img {
+        width: 60px;
+    }
+
+    .CORLOR {
+        width: 100%;
+    }
+
+    /* ---------- CARDS: 1 per row ---------- */
+    .card-form {
+        gap: 12px;
+        padding: 10px 0;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+        margin: 0;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        max-height: 220px;
+        object-fit: cover;
+    }
+
+    .card h2 {
+        font-size: 16px;
+        padding: 8px;
+        margin: 8px 0 6px;
+    }
+
+    .card label {
+        font-size: 12px;
+        padding: 0 8px 6px 8px;
+        margin-top: 0;
+    }
+
+    .card h3 {
+        font-size: 18px;
+        padding: 6px 8px;
+        margin: 0;
+        color: rgb(12, 194, 12);
+    }
+    
+    .card {
+    /* position: relative;
+    z-index: 1; */
+    /* ...rest stays the same... */
+    }
+
+    .card:hover {
+        z-index: 10;
+        box-shadow: 0 0 10px 5px rgb(230, 88, 88);
+        transform: scale(1.1);
+        transition: 0.4s ease-in-out;
+    }
+
+    .button1 {
+        padding: 8px;
+        margin-top: 6px;
+        margin-bottom: 10px;
+        flex-wrap: nowrap;
+    }
+
+    .button2 {
+        width: 80px;
+        height: 26px;
+        font-size: 12px;
+    }
+
+    .button3 i {
+        font-size: 20px;
+    }
+
+    .card-form .title {
+        font-size: 20px;
+        padding: 8px;
+        margin-top: 10px;
+        text-align: center;
+    }
+
+    /* ---------- CONTACT PAGE ---------- */
+    .body-con {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .mine {
+        flex-direction: column;
+    }
+
+    .contact-info {
+        margin-top: 30px;
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+    }
+
+    .contact-form-box {
+        width: 100%;
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .cardme {
+        width: 100%;
+        max-width: 340px;
+        padding: 15px;
+    }
+
+    /* ---------- FOOTER ---------- */
+    .footer {
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    .footer1,
+    .footer2 {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .footer h3 {
+        font-size: 20px;
+    }
+
+    .footer1 h4,
+    .footer2 h4 {
+        font-size: 13px;
+        text-align: center;
+        text-align-last: center;
+    }
+
+    .footer2 .icon,
+    .footer .icon {
+        justify-content: center;
+        font-size: 13px;
+    }
+
+    .last {
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .last p {
+        font-size: 12px;
+        text-align: center;
+        padding: 0 10px;
+    }
+    .contact{
+        margin: 0;
+        
+    }
+    .logo img{
+        width: 100%;
+    }
+    .logo1 img{
+        margin-top: 30px;
+        margin-right: 10px;
+        /* margin: 0; */
+    }
+    /* .cat{
+        width: 100%;
+        height: auto;
+    } */
+
+}
